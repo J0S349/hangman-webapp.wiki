@@ -1,7 +1,7 @@
 Output of tests with curl -v -s when run with "mvn -Dhangman.word=cat jetty:run"
 
 ```
-$ curl -v -s http://localhost:8080/rest/start
+$ curl -v -s 'http://localhost:8080/rest/start'
 *   Trying ::1...
 * Connected to localhost (::1) port 8080 (#0)
 > GET /rest/start HTTP/1.1
